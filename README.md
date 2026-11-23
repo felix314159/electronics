@@ -54,6 +54,9 @@ simple compass shown on small oled screen. works surprising well unless you put 
 ### Servo
 * Control two servo motors with your Pico
 
+## OLED Display Drivers (Micropython)
+* Contains single-file micropython drivers and a demo for various OLED displays (currently I only have displays with sh1106, ssd1306 and ssd1327 drivers)
+
 ## Other
 
 ### Attiny85 + Rotary Encoder + 4 LEDs
