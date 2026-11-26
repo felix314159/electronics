@@ -14,6 +14,9 @@
 ### lm386
 * Simple two-wire speaker powered by Arduino Giga and LM386. 
 
+## Battery Tester
+* Battery tester for a single AA Alkaline/NiMH battery, shows battery health on small OLED display.
+
 ## Clock
 * 4-digit clock + rotary encoder for setting time + attiny85 with external 32 kHz crystal
 
