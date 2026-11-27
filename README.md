@@ -78,8 +78,11 @@ simple compass shown on small oled screen. works surprising well unless you put 
 * Showcases how to power an LED via electromagnetic induction through magnetic coupling between two coils
 
 ### Relay Flyback
-
 * Demonstrates why u should use flyback diodes when working with e.g. relays. Requires an oscilloscope so that you can see the demonstrated effect.
+
+### Wired Mouse to Bluetooth Mouse Adapter
+* You can use your Pico 2 W to turn your wired mouse into a bluetooth mouse, here I did it for the Zowie FK1+
+
 
 ## Storage
 
